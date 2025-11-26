@@ -1,0 +1,80 @@
+{
+  "name": "Mebrahtom Okubay Documentation",
+  "initialRoute": "introduction",
+  "primaryColor": "#3B82F6",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "star"
+              }
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "icon": "lightbulb",
+            "pages": [
+              {
+                "title": "Network Basics",
+                "path": "network-basics",
+                "icon": "network"
+              },
+              {
+                "title": "IP Addressing",
+                "path": "ip-addressing",
+                "icon": "globe"
+              },
+              {
+                "title": "Wireless Networks",
+                "path": "wireless-networks",
+                "icon": "wifi"
+              }
+            ]
+          },
+          {
+            "group": "Advanced Topics",
+            "icon": "zap",
+            "pages": [
+              {
+                "title": "Routing and Transport Layers",
+                "path": "routing-protocols",
+                "icon": "share-2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Network Management API",
+            "icon": "terminal",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}

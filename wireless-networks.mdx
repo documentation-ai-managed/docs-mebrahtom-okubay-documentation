@@ -1,0 +1,110 @@
+---
+title: Wireless Networks
+description: Guide to wireless and mobile network technologies for small businesses
+---
+
+## Wireless und Mobil Netzwerk
+
+Wireless networks provide flexibility and mobility in modern business environments, enabling connectivity without physical cables.
+
+<Callout kind="info">Wireless networks use radio waves to transmit data between devices and access points.</Callout>
+
+## Wireless Standards
+
+Different Wi-Fi standards offer varying speeds and features for business applications.
+
+<Tabs>
+  <Tab title="Wi-Fi Standards" icon="wifi">
+    
+### Common Standards
+    - **802.11n**: Up to 600 Mbps, 2.4/5 GHz
+    - **802.11ac**: Up to 3.5 Gbps, 5 GHz
+    - **802.11ax (Wi-Fi 6)**: Up to 9.6 Gbps, improved efficiency
+    - **802.11be (Wi-Fi 7)**: Up to 46 Gbps, multi-gig speeds
+
+  </Tab>
+  <Tab title="Security Protocols" icon="shield">
+    
+### Wireless Security
+    - **WPA2**: Strong encryption for most business needs
+    - **WPA3**: Latest security standard with enhanced protection
+    - **WPS**: Simplified setup (use cautiously)
+    - **MAC Filtering**: Additional access control layer
+
+  </Tab>
+</Tabs>
+
+## Aufbau eines Heimnetzwerk
+
+Building a home network follows similar principles to small business networks but on a smaller scale.
+
+<Steps>
+  <Step title="Plan Network Layout" icon="map">
+    Identify device locations and coverage requirements.
+  </Step>
+  <Step title="Choose Equipment" icon="settings">
+    Select router, access points, and cables based on needs.
+  </Step>
+  <Step title="Configure Security" icon="lock">
+    Set up WPA3 encryption and strong passwords.
+  </Step>
+  <Step title="Test Connectivity" icon="check-circle">
+    Verify all devices can connect and communicate.
+  </Step>
+</Steps>
+
+## Mobile Network Technologies
+
+Mobile networks enable connectivity for smartphones, tablets, and IoT devices.
+
+<ExpandableGroup>
+  <Expandable title="4G LTE" default-open="true">
+    Fourth-generation mobile networks provide high-speed data access with typical download speeds of 5-50 Mbps.
+  </Expandable>
+  <Expandable title="5G Networks" default-open="false">
+    Fifth-generation technology offers significantly higher speeds (up to 10 Gbps) and lower latency for advanced applications.
+  </Expandable>
+  <Expandable title="IoT Connectivity" default-open="false">
+    Specialized protocols like NB-IoT and LTE-M optimize power consumption for battery-operated devices.
+  </Expandable>
+</ExpandableGroup>
+
+## Network Planning for Small Businesses
+
+Effective wireless network design requires careful consideration of coverage, capacity, and security.
+
+<CodeGroup tabs="WiFi Survey,Signal Test">
+  ```bash
+# Check Wi-Fi signal strength
+iwconfig wlan0
+  ```
+  ```bash
+# Scan available networks
+iwlist wlan0 scan
+  ```
+</CodeGroup>
+
+<Callout kind="tip">Conduct a site survey before deploying wireless networks to identify optimal access point placement.</Callout>
+
+## Die Zugriffsschicht
+
+The data link layer manages physical addressing and access to the network medium.
+
+<Tabs>
+  <Tab title="MAC Addressing" icon="tag">
+    
+### Physical Addresses
+    - 48-bit unique identifiers assigned to network interfaces
+    - Used for local network communication
+    - Essential for ARP resolution
+
+  </Tab>
+  <Tab title="Access Methods" icon="users">
+    
+### Network Access
+    - **CSMA/CD**: Used in wired Ethernet networks
+    - **CSMA/CA**: Used in wireless networks
+    - **Token Passing**: Deterministic access method
+
+  </Tab>
+</Tabs>

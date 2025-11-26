@@ -1,0 +1,90 @@
+---
+title: IP Addressing
+description: Comprehensive guide to IPv4, IPv6, DHCP, and network addressing
+---
+
+## Das Internetprotokoll
+
+The Internet Protocol (IP) is the foundation of internet communication, providing addressing and routing capabilities for network devices.
+
+## IPv4-Adressierung
+
+IPv4 uses 32-bit addresses written in dotted decimal notation, providing approximately 4.3 billion unique addresses.
+
+<Callout kind="info">IPv4 addresses are represented as four octets separated by dots, like `192.168.1.1`.</Callout>
+
+### Address Classes
+
+| Class | Range | Purpose | Subnet Mask |
+|-------|-------|---------|-------------|
+| A     | `1.0.0.0` - `126.255.255.255` | Large networks | `255.0.0.0` |
+| B     | `128.0.0.0` - `191.255.255.255` | Medium networks | `255.255.0.0` |
+| C     | `192.0.0.0` - `223.255.255.255` | Small networks | `255.255.255.0` |
+
+## IPv6-Adressierung
+
+IPv6 addresses are 128-bit and written in hexadecimal notation, providing virtually unlimited address space.
+
+<Expandable title="IPv6 Structure" default-open="true">
+  IPv6 addresses consist of eight 16-bit hexadecimal blocks separated by colons, like `2001:0db8:85a3:0000:0000:8a2e:0370:7334`.
+</Expandable>
+
+## Dynamische Adressierung mit DHCP
+
+Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses to devices on a network.
+
+<Steps>
+  <Step title="DHCP Discovery" icon="search">
+    Client broadcasts a discovery message to find DHCP servers.
+  </Step>
+  <Step title="DHCP Offer" icon="send">
+    Server responds with IP address offer and configuration details.
+  </Step>
+  <Step title="DHCP Request" icon="arrow-right">
+    Client requests the offered IP address.
+  </Step>
+  <Step title="DHCP Acknowledgment" icon="check-circle">
+    Server confirms the lease and provides final configuration.
+  </Step>
+</Steps>
+
+## Gateway zu anderen Netzwerken
+
+Gateways connect different networks and enable communication between them.
+
+<CodeGroup tabs="Gateway Config,Route Check">
+  ```bash
+# Set default gateway
+route add default gw 192.168.1.1
+  ```
+  ```bash
+# Check routing table
+route -n
+  ```
+</CodeGroup>
+
+## Adressauflösung
+
+Address Resolution Protocol (ARP) maps IP addresses to physical MAC addresses.
+
+<Callout kind="tip">Understanding ARP is crucial for troubleshooting connectivity issues in local networks.</Callout>
+
+<Tabs>
+  <Tab title="IPv4 vs IPv6" icon="compare">
+    
+### Key Differences
+    - **Address Length**: IPv4 (32-bit) vs IPv6 (128-bit)
+    - **Security**: IPv6 has built-in security features
+    - **Auto-configuration**: IPv6 supports stateless address auto-configuration
+    - **Header Complexity**: IPv6 has simpler header structure
+
+  </Tab>
+  <Tab title="Migration Strategies" icon="refresh-cw">
+    
+### Transition Approaches
+    - **Dual Stack**: Running both IPv4 and IPv6 simultaneously
+    - **Tunneling**: Encapsulating IPv6 packets within IPv4
+    - **Translation**: Converting between IPv4 and IPv6 addresses
+
+  </Tab>
+</Tabs>

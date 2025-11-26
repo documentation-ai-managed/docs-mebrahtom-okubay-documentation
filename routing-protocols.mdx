@@ -1,0 +1,115 @@
+---
+title: Routing and Transport Layers
+description: Advanced networking concepts including routing, transport protocols, and application services
+---
+
+## Routing zwischen Netzwerken
+
+Routing protocols determine the best paths for data packets to travel between different networks.
+
+<Callout kind="info">Routers use routing tables and protocols to make intelligent forwarding decisions.</Callout>
+
+## Transportschicht
+
+The transport layer ensures reliable data delivery between applications on different hosts.
+
+<Tabs>
+  <Tab title="TCP Protocol" icon="check-circle">
+    
+### Transmission Control Protocol
+    - **Connection-oriented**: Establishes reliable connections
+    - **Error checking**: Detects and corrects transmission errors
+    - **Flow control**: Prevents network congestion
+    - **Port numbers**: Identifies specific applications (0-65535)
+
+  </Tab>
+  <Tab title="UDP Protocol" icon="zap">
+    
+### User Datagram Protocol
+    - **Connectionless**: No connection establishment required
+    - **Faster**: Lower overhead than TCP
+    - **Best effort**: No guaranteed delivery
+    - **Real-time applications**: Video streaming, VoIP
+
+  </Tab>
+</Tabs>
+
+## Dienste der Anwendungsschicht
+
+Application layer protocols provide services directly to user applications.
+
+<Steps>
+  <Step title="HTTP/HTTPS" icon="globe">
+    Web browsing and secure online communication.
+  </Step>
+  <Step title="SMTP" icon="mail">
+    Email transmission between mail servers.
+  </Step>
+  <Step title="DNS" icon="search">
+    Domain name resolution to IP addresses.
+  </Step>
+  <Step title="FTP" icon="download">
+    File transfer between systems.
+  </Step>
+</Steps>
+
+## Werkzeuge für Netzwerktests
+
+Network testing tools help diagnose and troubleshoot connectivity issues.
+
+<ExpandableGroup>
+  <Expandable title="Ping" default-open="true">
+    Tests basic connectivity and measures round-trip time to remote hosts.
+  </Expandable>
+  <Expandable title="Traceroute" default-open="false">
+    Maps the path packets take through the network to identify routing issues.
+  </Expandable>
+  <Expandable title="Nmap" default-open="false">
+    Network scanning tool for discovering hosts and services on a network.
+  </Expandable>
+  <Expandable title="Wireshark" default-open="false">
+    Packet analyzer for detailed network traffic inspection and debugging.
+  </Expandable>
+</ExpandableGroup>
+
+## Practical Network Troubleshooting
+
+Systematic approach to identifying and resolving network problems.
+
+<CodeGroup tabs="Connectivity Test,Port Check">
+  ```bash
+# Test basic connectivity
+ping -c 4 google.com
+  ```
+  ```bash
+# Check open ports
+nmap -p 80,443 example.com
+  ```
+</CodeGroup>
+
+<Callout kind="tip">Always start troubleshooting from the physical layer and work up through the OSI model.</Callout>
+
+## Network Security Fundamentals
+
+Basic security practices protect small business networks from threats.
+
+<Tabs>
+  <Tab title="Firewall Configuration" icon="shield">
+    
+### Firewall Rules
+    - Block unauthorized inbound traffic
+    - Allow necessary outbound connections
+    - Implement network segmentation
+    - Regular rule audits
+
+  </Tab>
+  <Tab title="Access Control" icon="lock">
+    
+### Authentication Methods
+    - Strong password policies
+    - Multi-factor authentication
+    - Role-based access control
+    - Regular access reviews
+
+  </Tab>
+</Tabs>
